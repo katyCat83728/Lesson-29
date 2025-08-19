@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+    function display(some){
+        document.getElementById("demo").innerHTML = some
+    }
+    function sum(a,b){
+        sum = a + b
+        display(sum)
+    }
+    let MyPromise = new Promise(function(myResolve,myReject){
+    let x = 0
+    if (x == 0){
+    myResolve("Ok")
+    }
+    else{
+    myReject("Error ")
+    }
+
+    })
+
+    MyPromise.then(
+        function(value){sum(22,13)},
+        function(error){sum(error )}
+
+    )
+    </script>
+</body>
+</html>

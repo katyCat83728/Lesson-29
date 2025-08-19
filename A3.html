@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo1"></p>
+    <script>
+        function display(value){
+            document.getElementById("demo1").innerHTML = value
+        }
+
+        function calculator(a,b,myCallback){
+            let sum = a * b
+            myCallback(sum)
+        }
+        calculator(3,12,display)
+    </script>
+</body>
+</html>
